@@ -54,14 +54,14 @@ htmlcov/
 test-results/
 playwright-report/
 *.cover
-.coveragerc
+# .coveragerc - keep it for coverage configuration
 
 # Node.js
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-package-lock.json
+# package-lock.json - keep it for reproducible builds
 
 # Logs
 *.log
@@ -72,7 +72,7 @@ Thumbs.db
 .DS_Store
 
 # Poetry
-poetry.lock
+# poetry.lock - keep it for reproducible builds
 
 # Temporary files
 *.tmp
